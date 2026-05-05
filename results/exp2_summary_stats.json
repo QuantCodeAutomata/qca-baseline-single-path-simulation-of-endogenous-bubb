@@ -1,0 +1,32 @@
+{
+  "crn_seed": 42,
+  "scenarios": {
+    "b=0.0001": {
+      "b": 0.0001,
+      "max_logP": 0.08,
+      "min_logP": -0.03,
+      "final_logP": -0.03,
+      "total_trades": 129,
+      "n_bubble_episodes_above_b": 8,
+      "max_momentum": 0.07983
+    },
+    "b=0.01": {
+      "b": 0.01,
+      "max_logP": 0.13,
+      "min_logP": -0.01,
+      "final_logP": 0.05,
+      "total_trades": 167,
+      "n_bubble_episodes_above_b": 16,
+      "max_momentum": 0.090379
+    },
+    "b=0.02": {
+      "b": 0.02,
+      "max_logP": 0.3,
+      "min_logP": 0.0,
+      "final_logP": 0.12,
+      "total_trades": 230,
+      "n_bubble_episodes_above_b": 23,
+      "max_momentum": 0.210703
+    }
+  }
+}

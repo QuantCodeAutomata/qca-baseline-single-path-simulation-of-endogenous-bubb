@@ -1,0 +1,38 @@
+{
+  "crn_seed": 42,
+  "scenarios": {
+    "r=0.0005": {
+      "r": 0.0005,
+      "momentum_half_life": 1386.29,
+      "max_logP": 0.41,
+      "min_logP": -0.01,
+      "final_logP": 0.05,
+      "total_trades": 295,
+      "n_bubble_episodes_above_b": 10,
+      "max_momentum": 0.371615,
+      "mean_abs_momentum": 0.035042
+    },
+    "r=0.001": {
+      "r": 0.001,
+      "momentum_half_life": 693.15,
+      "max_logP": 0.3,
+      "min_logP": 0.0,
+      "final_logP": 0.12,
+      "total_trades": 230,
+      "n_bubble_episodes_above_b": 23,
+      "max_momentum": 0.210703,
+      "mean_abs_momentum": 0.023114
+    },
+    "r=0.005": {
+      "r": 0.005,
+      "momentum_half_life": 138.63,
+      "max_logP": 0.55,
+      "min_logP": 0.0,
+      "final_logP": 0.52,
+      "total_trades": 196,
+      "n_bubble_episodes_above_b": 24,
+      "max_momentum": 0.075493,
+      "mean_abs_momentum": 0.020759
+    }
+  }
+}

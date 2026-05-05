@@ -1,0 +1,30 @@
+{
+  "params": {
+    "T": 5000,
+    "d": 0.01,
+    "r": 0.001,
+    "Lambda": -2.0,
+    "k": 10.0,
+    "h": 0.2,
+    "a": -1.0,
+    "b": 0.02,
+    "c": 1.0,
+    "logP_0": 0.0,
+    "logP_1": 0.0,
+    "x_0": 0.0,
+    "x_1": 0.0,
+    "N_0": 0,
+    "N_1": 0,
+    "seed": 42
+  },
+  "summary": {
+    "total_trades": 230,
+    "trade_rate": 0.046,
+    "max_logP": 0.3,
+    "min_logP": 0.0,
+    "final_logP": 0.12,
+    "max_momentum": 0.210703,
+    "min_momentum": -0.026461,
+    "n_bubble_episodes_above_b": 23
+  }
+}
